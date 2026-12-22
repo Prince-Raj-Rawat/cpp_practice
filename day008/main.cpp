@@ -1,12 +1,16 @@
-#include "raylib.h"
+#include <raylib.h>
 
 int main(){
-    InitWindow(400,400,"calculator");
+    InitWindow(500,500,"calculator");
     SetTargetFPS(60);
     while(!WindowShouldClose()){
+
+        
         BeginDrawing();
-        ClearBackground(RAYWHITE);
-        DrawText("0",20,30,40,BLACK);
+        ClearBackground(BLACK);
+        DrawRectangle(0,0,500,100,WHITE);
+        DrawRectangle(0,100,500,400,BLUE);
+        
         EndDrawing();
     }
 
